@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:27+00:00",
+ "updated": "2026-11-30T03:54+00:00",
  "models": {
   "2GB": {
    "offers": [
@@ -199,13 +199,6 @@
      "currency": "EUR",
      "url": "https://www.welectron.com/Raspberry-Pi-5-16-GB",
      "source": "https://www.welectron.com/Raspberry-Pi-5-16-GB"
-    },
-    {
-     "shop": "Melopero (IT)",
-     "price": 432.4,
-     "currency": "EUR",
-     "url": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-16gb/",
-     "source": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-16gb/"
     }
    ],
    "fresh": true
