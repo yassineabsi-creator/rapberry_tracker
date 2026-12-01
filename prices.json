@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:54+00:00",
+ "updated": "2026-12-01T11:27+00:00",
  "models": {
   "2GB": {
    "offers": [
@@ -65,11 +65,11 @@
      "source": "https://www.kiwi-electronics.com/en/brand-raspberry-pi/raspberry-pi-5-4gb-11579"
     },
     {
-     "shop": "RaspberryStore (NL)",
-     "price": 124.95,
-     "currency": "EUR",
-     "url": "https://www.raspberrystore.nl/PrestaShop/en/Raspberry_pi_5/507-raspberry-pi-5-4gb-5056561803319.html",
-     "source": "https://www.raspberrystore.nl/PrestaShop/en/Raspberry_pi_5/507-raspberry-pi-5-4gb-5056561803319.html"
+     "shop": "Melopero (IT)",
+     "price": 134.2,
+     "currency": "USD",
+     "url": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-4gb/",
+     "source": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-4gb/"
     },
     {
      "shop": "Raspberrypi.dk (DK)",
@@ -119,13 +119,6 @@
      "source": "https://www.sparkfun.com/raspberry-pi-5-8gb.html"
     },
     {
-     "shop": "RaspberryStore (NL)",
-     "price": 184.95,
-     "currency": "EUR",
-     "url": "https://www.raspberrystore.nl/PrestaShop/nl/raspberry-pi-5/508-raspberry-pi-5-8gb-5056561803326.html",
-     "source": "https://www.raspberrystore.nl/PrestaShop/nl/raspberry-pi-5/508-raspberry-pi-5-8gb-5056561803326.html"
-    },
-    {
      "shop": "Adafruit (US)",
      "price": 200.0,
      "currency": "USD",
@@ -161,18 +154,18 @@
      "source": "https://www.kiwi-electronics.com/en/raspberry-pi-5-8gb-11580"
     },
     {
+     "shop": "Melopero (IT)",
+     "price": 213.5,
+     "currency": "USD",
+     "url": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-8gb/",
+     "source": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-8gb/"
+    },
+    {
      "shop": "Office Partner (DE)",
      "price": 199.9,
      "currency": "EUR",
      "url": "https://www.office-partner.de/raspberry-pi-modell-5-8gb-n2008301863",
      "source": "https://www.office-partner.de/raspberry-pi-modell-5-8gb-n2008301863"
-    },
-    {
-     "shop": "OpenCircuit (NL)",
-     "price": 263.8,
-     "currency": "EUR",
-     "url": "https://opencircuit.shop/product/raspberry-pi-5-8gb-2",
-     "source": "https://opencircuit.shop/product/raspberry-pi-5-8gb-2"
     }
    ],
    "fresh": true
@@ -199,6 +192,13 @@
      "currency": "EUR",
      "url": "https://www.welectron.com/Raspberry-Pi-5-16-GB",
      "source": "https://www.welectron.com/Raspberry-Pi-5-16-GB"
+    },
+    {
+     "shop": "Melopero (IT)",
+     "price": 470.0,
+     "currency": "USD",
+     "url": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-16gb/",
+     "source": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-16gb/"
     }
    ],
    "fresh": true
