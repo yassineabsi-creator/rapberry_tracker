@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:40+00:00",
+ "updated": "2026-12-07T03:58+00:00",
  "models": {
   "2GB": {
    "offers": [
@@ -51,18 +51,18 @@
      "source": "https://www.welectron.com/Raspberry-Pi-5-4-GB"
     },
     {
-     "shop": "Melopero (IT)",
-     "price": 123.46,
-     "currency": "EUR",
-     "url": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-4gb/",
-     "source": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-4gb/"
-    },
-    {
      "shop": "BerryBase (DE)",
      "price": 123.9,
      "currency": "EUR",
      "url": "https://www.berrybase.de/en/raspberry-pi-5-4gb-ram",
      "source": "https://www.berrybase.de/en/raspberry-pi-5-4gb-ram"
+    },
+    {
+     "shop": "Melopero (IT)",
+     "price": 124.01,
+     "currency": "EUR",
+     "url": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-4gb/",
+     "source": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-4gb/"
     },
     {
      "shop": "Kiwi Electronics (NL)",
@@ -169,7 +169,7 @@
     },
     {
      "shop": "Melopero (IT)",
-     "price": 196.42,
+     "price": 197.28,
      "currency": "EUR",
      "url": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-8gb/",
      "source": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-8gb/"
@@ -216,7 +216,7 @@
     },
     {
      "shop": "Melopero (IT)",
-     "price": 432.4,
+     "price": 434.3,
      "currency": "EUR",
      "url": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-16gb/",
      "source": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-16gb/"
