@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:59+00:00",
+ "updated": "2026-12-09T07:26+00:00",
  "models": {
   "2GB": {
    "offers": [
@@ -52,7 +52,7 @@
     },
     {
      "shop": "Melopero (IT)",
-     "price": 123.51,
+     "price": 123.48,
      "currency": "EUR",
      "url": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-4gb/",
      "source": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-4gb/"
@@ -162,7 +162,7 @@
     },
     {
      "shop": "Melopero (IT)",
-     "price": 196.49,
+     "price": 196.45,
      "currency": "EUR",
      "url": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-8gb/",
      "source": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-8gb/"
@@ -209,7 +209,7 @@
     },
     {
      "shop": "Melopero (IT)",
-     "price": 432.56,
+     "price": 432.47,
      "currency": "EUR",
      "url": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-16gb/",
      "source": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-16gb/"
