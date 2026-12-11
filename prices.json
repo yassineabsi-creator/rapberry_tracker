@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:00+00:00",
+ "updated": "2026-12-11T11:54+00:00",
  "models": {
   "2GB": {
    "offers": [
@@ -52,17 +52,10 @@
     },
     {
      "shop": "Melopero (IT)",
-     "price": 123.34,
+     "price": 124.54,
      "currency": "EUR",
      "url": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-4gb/",
      "source": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-4gb/"
-    },
-    {
-     "shop": "BerryBase (DE)",
-     "price": 123.9,
-     "currency": "EUR",
-     "url": "https://www.berrybase.de/en/raspberry-pi-5-4gb-ram",
-     "source": "https://www.berrybase.de/en/raspberry-pi-5-4gb-ram"
     },
     {
      "shop": "RaspberryStore (NL)",
@@ -77,6 +70,13 @@
      "currency": "EUR",
      "url": "https://raspberrypi.dk/en/?p=196259",
      "source": "https://raspberrypi.dk/en/?p=196259"
+    },
+    {
+     "shop": "BerryBase (DE)",
+     "price": 127.9,
+     "currency": "EUR",
+     "url": "https://www.berrybase.de/en/raspberry-pi-5-4gb-ram",
+     "source": "https://www.berrybase.de/en/raspberry-pi-5-4gb-ram"
     },
     {
      "shop": "Audiophonics (FR)",
@@ -162,7 +162,7 @@
     },
     {
      "shop": "Melopero (IT)",
-     "price": 196.22,
+     "price": 198.14,
      "currency": "EUR",
      "url": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-8gb/",
      "source": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-8gb/"
