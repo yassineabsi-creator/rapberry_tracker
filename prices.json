@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:06+00:00",
+ "updated": "2026-12-13T09:52+00:00",
  "models": {
   "2GB": {
    "offers": [
@@ -52,7 +52,7 @@
     },
     {
      "shop": "Melopero (IT)",
-     "price": 124.43,
+     "price": 124.47,
      "currency": "EUR",
      "url": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-4gb/",
      "source": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-4gb/"
@@ -65,8 +65,15 @@
      "source": "https://www.raspberrystore.nl/PrestaShop/en/Raspberry_pi_5/507-raspberry-pi-5-4gb-5056561803319.html"
     },
     {
+     "shop": "Kiwi Electronics (NL)",
+     "price": 125.83,
+     "currency": "EUR",
+     "url": "https://www.kiwi-electronics.com/en/brand-raspberry-pi/raspberry-pi-5-4gb-11579",
+     "source": "https://www.kiwi-electronics.com/en/brand-raspberry-pi/raspberry-pi-5-4gb-11579"
+    },
+    {
      "shop": "Raspberrypi.dk (DK)",
-     "price": 126.91,
+     "price": 126.97,
      "currency": "EUR",
      "url": "https://raspberrypi.dk/en/?p=196259",
      "source": "https://raspberrypi.dk/en/?p=196259"
@@ -155,7 +162,7 @@
     },
     {
      "shop": "Melopero (IT)",
-     "price": 197.96,
+     "price": 198.02,
      "currency": "EUR",
      "url": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-8gb/",
      "source": "https://www.melopero.com/en/shop/boards/pi5/raspberry-pi-5-8gb/"
