@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:39+00:00",
+ "updated": "2026-12-21T01:47+00:00",
  "models": {
   "2GB": {
    "offers": [
@@ -63,13 +63,6 @@
      "currency": "EUR",
      "url": "https://www.raspberrystore.nl/PrestaShop/en/Raspberry_pi_5/507-raspberry-pi-5-4gb-5056561803319.html",
      "source": "https://www.raspberrystore.nl/PrestaShop/en/Raspberry_pi_5/507-raspberry-pi-5-4gb-5056561803319.html"
-    },
-    {
-     "shop": "Kiwi Electronics (NL)",
-     "price": 125.83,
-     "currency": "EUR",
-     "url": "https://www.kiwi-electronics.com/en/brand-raspberry-pi/raspberry-pi-5-4gb-11579",
-     "source": "https://www.kiwi-electronics.com/en/brand-raspberry-pi/raspberry-pi-5-4gb-11579"
     },
     {
      "shop": "Raspberrypi.dk (DK)",
