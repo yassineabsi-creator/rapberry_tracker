@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:39+00:00",
+ "updated": "2026-12-23T03:03+00:00",
  "models": {
   "2GB": {
    "offers": [
@@ -70,6 +70,13 @@
      "currency": "EUR",
      "url": "https://raspberrypi.dk/en/?p=196259",
      "source": "https://raspberrypi.dk/en/?p=196259"
+    },
+    {
+     "shop": "Kiwi Electronics (NL)",
+     "price": 127.04,
+     "currency": "EUR",
+     "url": "https://www.kiwi-electronics.com/en/brand-raspberry-pi/raspberry-pi-5-4gb-11579",
+     "source": "https://www.kiwi-electronics.com/en/brand-raspberry-pi/raspberry-pi-5-4gb-11579"
     },
     {
      "shop": "BerryBase (DE)",
@@ -147,6 +154,13 @@
      "source": "https://www.berrybase.de/en/raspberry-pi-5-8gb-ram"
     },
     {
+     "shop": "BerryBase (AT)",
+     "price": 189.0,
+     "currency": "EUR",
+     "url": "https://www.berrybase.at/en/raspberry-pi-5-8gb-ram",
+     "source": "https://www.berrybase.at/en/raspberry-pi-5-8gb-ram"
+    },
+    {
      "shop": "Welectron (DE)",
      "price": 189.0,
      "currency": "EUR",
@@ -159,13 +173,6 @@
      "currency": "EUR",
      "url": "https://www.office-partner.de/raspberry-pi-modell-5-8gb-n2008301863",
      "source": "https://www.office-partner.de/raspberry-pi-modell-5-8gb-n2008301863"
-    },
-    {
-     "shop": "Kiwi Electronics (NL)",
-     "price": 200.85,
-     "currency": "EUR",
-     "url": "https://www.kiwi-electronics.com/en/raspberry-pi-5-8gb-11580",
-     "source": "https://www.kiwi-electronics.com/en/raspberry-pi-5-8gb-11580"
     },
     {
      "shop": "OpenCircuit (NL)",
