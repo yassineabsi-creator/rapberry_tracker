@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:03+00:00",
+ "updated": "2026-12-24T02:59+00:00",
  "models": {
   "2GB": {
    "offers": [
@@ -65,13 +65,6 @@
      "source": "https://www.raspberrystore.nl/PrestaShop/en/Raspberry_pi_5/507-raspberry-pi-5-4gb-5056561803319.html"
     },
     {
-     "shop": "Raspberrypi.dk (DK)",
-     "price": 126.91,
-     "currency": "EUR",
-     "url": "https://raspberrypi.dk/en/?p=196259",
-     "source": "https://raspberrypi.dk/en/?p=196259"
-    },
-    {
      "shop": "Kiwi Electronics (NL)",
      "price": 127.04,
      "currency": "EUR",
@@ -84,6 +77,13 @@
      "currency": "EUR",
      "url": "https://www.berrybase.de/en/raspberry-pi-5-4gb-ram",
      "source": "https://www.berrybase.de/en/raspberry-pi-5-4gb-ram"
+    },
+    {
+     "shop": "Raspberrypi.dk (DK)",
+     "price": 128.3,
+     "currency": "EUR",
+     "url": "https://raspberrypi.dk/en/?p=196259",
+     "source": "https://raspberrypi.dk/en/?p=196259"
     },
     {
      "shop": "Audiophonics (FR)",
