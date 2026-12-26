@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:52+00:00",
+ "updated": "2026-12-26T02:43+00:00",
  "models": {
   "2GB": {
    "offers": [
@@ -176,7 +176,7 @@
     },
     {
      "shop": "OpenCircuit (NL)",
-     "price": 256.0,
+     "price": 255.25,
      "currency": "EUR",
      "url": "https://opencircuit.shop/product/raspberry-pi-5-8gb-2",
      "source": "https://opencircuit.shop/product/raspberry-pi-5-8gb-2"
